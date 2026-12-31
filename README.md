@@ -15,7 +15,7 @@ Three connected repositories modeling a credit policy and underwriting workflow:
 ## Stack
 
 - **Backend & Architecture:** C# (`.NET`, `ASP.NET Core`), Python (`FastAPI`, `Pydantic`, `async/await`), Node.js (`TypeScript`), Go · Microservices, REST, gRPC, CQRS, Event-Driven
-- **Applied AI:** RAG (hybrid search & retrieval), Multi-Agent workflows, MCP, Tool Calling, LLM Evals, `LangGraph`, `Azure AI Foundry`
-- **Frontend:** TypeScript, React, Next.js, Vue.js, Angular
+- **Applied AI:** RAG (hybrid search & retrieval), Multi-Agent workflows, MCP, Tool Calling, LLM Evals, `LangGraph`, `Azure AI Foundry`, `Google Antigravity`
+- **Frontend:** TypeScript, React, Next.js, Vue.js
 - **Data:** SQL Server, PostgreSQL (`pgvector` + full-text search), Oracle, Redis
 - **Cloud & Ops:** Azure, OCI, Docker, Kubernetes, Terraform, Azure DevOps, GitHub Actions, `pytest`, `ruff`, `mypy`
